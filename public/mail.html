@@ -1,0 +1,952 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Email Preview</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Manrope:wght@500;600&display=swap");
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #ffffff;
+        font-family: "Manrope", Helvetica, Arial, sans-serif;
+      }
+      table {
+        border-spacing: 0;
+        border-collapse: collapse;
+      }
+      .wrapper {
+        width: 100%;
+        table-layout: fixed;
+      }
+      .container {
+        width: 100%;
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+
+      /* Мобильная адаптация */
+      @media only screen and (max-width: 640px) {
+        .m-hide {
+          display: none !important;
+        }
+        .m-center-block {
+          padding-left: 24px !important;
+          padding-right: 24px !important;
+          box-sizing: border-box !important;
+          width: 100% !important;
+          display: block !important;
+        }
+        .m-w-100 {
+          width: 100% !important;
+          max-width: 100% !important;
+          display: block !important;
+          box-sizing: border-box !important;
+        }
+        .m-card-td {
+          display: block !important;
+          width: 100% !important;
+          max-width: 380px !important;
+          margin: 0 auto 24px auto !important;
+        }
+        .m-svg-cell {
+          height: 200px !important;
+          padding-top: 24px !important;
+        }
+        .m-svg-wrap {
+          width: 100% !important;
+          padding: 0 !important;
+          text-align: center !important;
+          max-height: none !important;
+        }
+        .m-svg-img-1 {
+          width: 55% !important;
+          height: auto !important;
+          display: block !important;
+          margin: 0 auto !important;
+        }
+        .m-svg-img-2 {
+          width: 75% !important;
+          max-width: none !important;
+          height: auto !important;
+          display: block !important;
+          margin: 0 auto !important;
+        }
+        .m-svg-img-3 {
+          width: 100% !important;
+          max-width: none !important;
+          height: auto !important;
+          display: block !important;
+        }
+        .m-btn-td {
+          display: block !important;
+          width: 100% !important;
+          margin-bottom: 8px !important;
+        }
+        .m-btn-gap {
+          display: none !important;
+        }
+        .m-btn {
+          display: block !important;
+          width: 100% !important;
+          box-sizing: border-box !important;
+        }
+        .m-footer-col {
+          display: block !important;
+          width: 100% !important;
+          text-align: center !important;
+          padding: 12px 0 !important;
+        }
+        .m-footer-wrap {
+          padding: 0 24px !important;
+          box-sizing: border-box !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <table
+      class="wrapper"
+      width="100%"
+      cellpadding="0"
+      cellspacing="0"
+      role="presentation"
+    >
+      <tr>
+        <td align="center" style="padding: 16px">
+          <!--[if (gte mso 9)|(IE)]>
+        <table width="1000" align="center" cellpadding="0" cellspacing="0" border="0"><tr><td>
+        <![endif]-->
+          <table
+            class="container"
+            width="100%"
+            cellpadding="0"
+            cellspacing="0"
+            role="presentation"
+          >
+            <!-- Первый блок (Фон) -->
+            <tr>
+              <td
+                background="https://rybalkon.ru/materials/mail1/img01.png"
+                bgcolor="#e0e0e0"
+                style="
+                  height: 405px;
+                  border-radius: 10px;
+                  text-align: center;
+                  vertical-align: middle;
+                  background-size: cover;
+                  background-position: center;
+                "
+              >
+                <table
+                  align="center"
+                  cellpadding="0"
+                  cellspacing="0"
+                  role="presentation"
+                  style="
+                    background-color: rgba(255, 255, 255, 0.7);
+                    border-radius: 20px;
+                    margin: 0 auto;
+                  "
+                >
+                  <tr>
+                    <td style="padding: 16px">
+                      <table
+                        cellpadding="0"
+                        cellspacing="0"
+                        role="presentation"
+                      >
+                        <tr>
+                          <td valign="top" style="padding-right: 16px">
+                            <img
+                              src="https://rybalkon.ru/materials/mail1/icon01.png"
+                              alt="icon"
+                              width="40"
+                              height="40"
+                              style="
+                                display: block;
+                                border-radius: 10px;
+                                background-color: #ffffff;
+                              "
+                            />
+                          </td>
+                          <td valign="middle" align="left">
+                            <div
+                              style="
+                                font-size: 10px;
+                                font-weight: 600;
+                                color: #808080;
+                                margin-bottom: 6px;
+                                line-height: 1.1;
+                                letter-spacing: -0.1px;
+                              "
+                            >
+                              From Nikita Rybalko
+                            </div>
+                            <div
+                              style="
+                                font-size: 15px;
+                                font-weight: 500;
+                                color: #000000;
+                                line-height: 1.1;
+                                letter-spacing: -0.15px;
+                              "
+                            >
+                              Цифровой оптовый каталог <br />и сбор заявок
+                            </div>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td height="40" style="font-size: 0; line-height: 0">&nbsp;</td>
+            </tr>
+
+            <!-- Второй блок: Приветствие -->
+            <tr>
+              <td align="center" class="m-center-block">
+                <table
+                  width="100%"
+                  cellpadding="0"
+                  cellspacing="0"
+                  role="presentation"
+                >
+                  <tr>
+                    <td width="25%" class="m-hide">&nbsp;</td>
+                    <td width="50%" align="left" class="m-w-100">
+                      <h1
+                        style="
+                          margin: 0;
+                          padding: 0;
+                          font-family:
+                            &quot;Manrope&quot;, Helvetica, Arial, sans-serif;
+                          font-weight: 600;
+                          font-size: 28px;
+                          line-height: 110%;
+                          letter-spacing: -1%;
+                          color: #000000;
+                          margin-bottom: 16px;
+                        "
+                      >
+                        Здравствуйте, {{COMPANY_NAME}}!
+                      </h1>
+                      <p
+                        style="
+                          margin: 0;
+                          padding: 0;
+                          font-family:
+                            &quot;Manrope&quot;, Helvetica, Arial, sans-serif;
+                          font-weight: 500;
+                          font-size: 13px;
+                          line-height: 120%;
+                          letter-spacing: -1%;
+                          color: #808080;
+                        "
+                      >
+                        Меня зовут Никита, я независимый web-разработчик.
+                        Помогаю производствам переводить оптовые продажи в
+                        удобный цифровой формат.
+                      </p>
+                    </td>
+                    <td width="25%" class="m-hide">&nbsp;</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td height="40" style="font-size: 0; line-height: 0">&nbsp;</td>
+            </tr>
+
+            <!-- Третий блок: Анализ сайта (С динамическим контентом) -->
+            <tr>
+              <td align="center" class="m-center-block">
+                <table
+                  width="100%"
+                  cellpadding="0"
+                  cellspacing="0"
+                  role="presentation"
+                >
+                  <tr>
+                    <td
+                      align="center"
+                      bgcolor="#f4f5f7"
+                      style="
+                        background-color: #f4f5f7;
+                        border-radius: 12px;
+                        padding: 24px 0;
+                      "
+                    >
+                      <table
+                        width="50%"
+                        class="m-w-100"
+                        cellpadding="0"
+                        cellspacing="0"
+                        role="presentation"
+                        style="padding: 0 16px"
+                      >
+                        <tr>
+                          <td
+                            width="50%"
+                            align="left"
+                            valign="top"
+                            style="
+                              font-family:
+                                &quot;Manrope&quot;, Helvetica, Arial,
+                                sans-serif;
+                              font-size: 13px;
+                              font-weight: 600;
+                              color: #808080;
+                              line-height: 110%;
+                              letter-spacing: -0.1px;
+                            "
+                          >
+                            /
+                          </td>
+                          <td
+                            width="50%"
+                            align="right"
+                            valign="top"
+                            style="
+                              font-family:
+                                &quot;Manrope&quot;, Helvetica, Arial,
+                                sans-serif;
+                              font-size: 13px;
+                              font-weight: 600;
+                              color: #808080;
+                              line-height: 110%;
+                              letter-spacing: -0.1px;
+                            "
+                          >
+                            АНАЛИЗ САЙТА
+                          </td>
+                        </tr>
+                        <tr>
+                          <td
+                            colspan="2"
+                            height="30"
+                            style="font-size: 0; line-height: 0"
+                          >
+                            &nbsp;
+                          </td>
+                        </tr>
+                        <tr>
+                          <td
+                            colspan="2"
+                            align="left"
+                            style="
+                              font-family:
+                                &quot;Manrope&quot;, Helvetica, Arial,
+                                sans-serif;
+                              font-size: 13px;
+                              font-weight: 500;
+                              color: #1f2228;
+                              line-height: 130%;
+                              letter-spacing: -0.1px;
+                              padding-bottom: 12px;
+                            "
+                          >
+                            {{ANALYSIS_TEXT}}
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td height="40" style="font-size: 0; line-height: 0">&nbsp;</td>
+            </tr>
+
+            <!-- Четвертый блок: Вступление к плашкам -->
+            <tr>
+              <td align="center" class="m-center-block">
+                <table
+                  width="100%"
+                  cellpadding="0"
+                  cellspacing="0"
+                  role="presentation"
+                >
+                  <tr>
+                    <td align="center">
+                      <table
+                        width="50%"
+                        class="m-w-100"
+                        cellpadding="0"
+                        cellspacing="0"
+                        role="presentation"
+                      >
+                        <tr>
+                          <td
+                            align="left"
+                            style="
+                              font-family:
+                                &quot;Manrope&quot;, Helvetica, Arial,
+                                sans-serif;
+                              font-size: 13px;
+                              font-weight: 500;
+                              line-height: 130%;
+                              letter-spacing: -0.1px;
+                            "
+                          >
+                            <span style="color: #828893"
+                              >Я предлагаю разработать
+                            </span>
+                            <span style="color: #0c1119"
+                              >современный B2B-каталог для вашей компании</span
+                            >
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td height="40" style="font-size: 0; line-height: 0">&nbsp;</td>
+            </tr>
+
+            <!-- Плашки -->
+            <tr>
+              <td align="center">
+                <table
+                  width="100%"
+                  cellpadding="0"
+                  cellspacing="0"
+                  role="presentation"
+                >
+                  <tr>
+                    <!-- Плашка 1 -->
+                    <td
+                      width="32%"
+                      valign="top"
+                      class="m-card-td"
+                      bgcolor="#f4f5f7"
+                      style="background-color: #f4f5f7; border-radius: 16px"
+                    >
+                      <table
+                        width="100%"
+                        cellpadding="0"
+                        cellspacing="0"
+                        role="presentation"
+                      >
+                        <tr>
+                          <td
+                            class="m-svg-cell"
+                            valign="center"
+                            align="center"
+                            height="160"
+                            style="padding-top: 24px; overflow: hidden"
+                          >
+                            <div
+                              class="m-svg-wrap"
+                              style="
+                                width: 100%;
+                                overflow: hidden;
+                                box-sizing: border-box;
+                              "
+                            >
+                              <img
+                                class="m-svg-img-1"
+                                src="https://rybalkon.ru/materials/mail1/svg01.png"
+                                alt="Каталог"
+                                border="0"
+                                style="
+                                  display: block;
+                                  width: 60%;
+                                  height: auto;
+                                  margin: 0 auto;
+                                "
+                              />
+                            </div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td
+                            valign="bottom"
+                            align="left"
+                            style="padding: 0 20px 20px 20px"
+                          >
+                            <h2
+                              style="
+                                margin: 0 0 6px 0;
+                                padding: 0;
+                                font-family:
+                                  &quot;Manrope&quot;, Helvetica, Arial,
+                                  sans-serif;
+                                font-weight: 600;
+                                font-size: 20px;
+                                color: #000000;
+                                line-height: 110%;
+                                letter-spacing: -0.2px;
+                              "
+                            >
+                              Каталог
+                            </h2>
+                            <p
+                              style="
+                                margin: 0;
+                                padding: 0;
+                                font-family:
+                                  &quot;Manrope&quot;, Helvetica, Arial,
+                                  sans-serif;
+                                font-weight: 500;
+                                font-size: 13px;
+                                color: #0c1119;
+                                line-height: 120%;
+                                letter-spacing: -0.1px;
+                              "
+                            >
+                              Удобная структура и фильтрация для вашего
+                              ассортимента
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                    <td
+                      width="2%"
+                      class="m-hide"
+                      style="font-size: 0; line-height: 0"
+                    >
+                      &nbsp;
+                    </td>
+                    <!-- Плашка 2 -->
+                    <td
+                      width="32%"
+                      valign="top"
+                      class="m-card-td"
+                      bgcolor="#f4f5f7"
+                      style="background-color: #f4f5f7; border-radius: 16px"
+                    >
+                      <table
+                        width="100%"
+                        cellpadding="0"
+                        cellspacing="0"
+                        role="presentation"
+                      >
+                        <tr>
+                          <td
+                            class="m-svg-cell"
+                            valign="center"
+                            align="center"
+                            height="160"
+                            style="padding-top: 24px; overflow: hidden"
+                          >
+                            <div
+                              class="m-svg-wrap"
+                              style="width: 100%; overflow: hidden"
+                            >
+                              <img
+                                class="m-svg-img-2"
+                                src="https://rybalkon.ru/materials/mail1/svg02.png"
+                                alt="Заказы"
+                                border="0"
+                                style="
+                                  display: block;
+                                  width: 85%;
+                                  max-width: none;
+                                  height: auto;
+                                  margin: 0 auto;
+                                "
+                              />
+                            </div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td
+                            valign="bottom"
+                            align="left"
+                            style="padding: 0 20px 20px 20px"
+                          >
+                            <h2
+                              style="
+                                margin: 0 0 6px 0;
+                                padding: 0;
+                                font-family:
+                                  &quot;Manrope&quot;, Helvetica, Arial,
+                                  sans-serif;
+                                font-weight: 600;
+                                font-size: 20px;
+                                color: #000000;
+                                line-height: 110%;
+                                letter-spacing: -0.2px;
+                              "
+                            >
+                              Заказы
+                            </h2>
+                            <p
+                              style="
+                                margin: 0;
+                                padding: 0;
+                                font-family:
+                                  &quot;Manrope&quot;, Helvetica, Arial,
+                                  sans-serif;
+                                font-weight: 500;
+                                font-size: 13px;
+                                color: #0c1119;
+                                line-height: 120%;
+                                letter-spacing: -0.1px;
+                              "
+                            >
+                              Формирование корзины и запроса коммерческого
+                              предложения прямо на сайте
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                    <td
+                      width="2%"
+                      class="m-hide"
+                      style="font-size: 0; line-height: 0"
+                    >
+                      &nbsp;
+                    </td>
+                    <!-- Плашка 3 -->
+                    <td
+                      width="32%"
+                      valign="top"
+                      class="m-card-td"
+                      bgcolor="#f4f5f7"
+                      style="background-color: #f4f5f7; border-radius: 16px"
+                    >
+                      <table
+                        width="100%"
+                        cellpadding="0"
+                        cellspacing="0"
+                        role="presentation"
+                      >
+                        <tr>
+                          <td
+                            class="m-svg-cell"
+                            valign="center"
+                            align="center"
+                            height="160"
+                            style="padding-top: 24px; overflow: hidden"
+                          >
+                            <div
+                              class="m-svg-wrap"
+                              style="width: 100%; overflow: hidden"
+                            >
+                              <img
+                                class="m-svg-img-3"
+                                src="https://rybalkon.ru/materials/mail1/svg03.png"
+                                alt="Инструменты"
+                                border="0"
+                                style="
+                                  display: block;
+                                  width: 100%;
+                                  max-width: none;
+                                  height: auto;
+                                "
+                              />
+                            </div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td
+                            valign="bottom"
+                            align="left"
+                            style="padding: 0 20px 20px 20px"
+                          >
+                            <h2
+                              style="
+                                margin: 0 0 6px 0;
+                                padding: 0;
+                                font-family:
+                                  &quot;Manrope&quot;, Helvetica, Arial,
+                                  sans-serif;
+                                font-weight: 600;
+                                font-size: 20px;
+                                color: #000000;
+                                line-height: 110%;
+                                letter-spacing: -0.2px;
+                              "
+                            >
+                              Инструменты
+                            </h2>
+                            <p
+                              style="
+                                margin: 0;
+                                padding: 0;
+                                font-family:
+                                  &quot;Manrope&quot;, Helvetica, Arial,
+                                  sans-serif;
+                                font-weight: 500;
+                                font-size: 13px;
+                                color: #0c1119;
+                                line-height: 120%;
+                                letter-spacing: -0.1px;
+                              "
+                            >
+                              Например, аналитика сайта, маркетингов
+                              email-рассылки и другие
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td height="80" style="font-size: 0; line-height: 0">&nbsp;</td>
+            </tr>
+
+            <!-- Пятый блок: Призыв к действию -->
+            <tr>
+              <td align="center" class="m-center-block">
+                <table
+                  width="100%"
+                  cellpadding="0"
+                  cellspacing="0"
+                  role="presentation"
+                >
+                  <tr>
+                    <td align="center">
+                      <table
+                        width="50%"
+                        class="m-w-100"
+                        cellpadding="0"
+                        cellspacing="0"
+                        role="presentation"
+                      >
+                        <tr>
+                          <td
+                            align="left"
+                            style="
+                              font-family:
+                                &quot;Manrope&quot;, Helvetica, Arial,
+                                sans-serif;
+                              font-size: 13px;
+                              font-weight: 500;
+                              color: #828893;
+                              line-height: 130%;
+                              letter-spacing: -0.1px;
+                              padding-bottom: 12px;
+                            "
+                          >
+                            Это базовая, но мощная витрина, которая повысит
+                            статус компании в глазах партнеров.
+                          </td>
+                        </tr>
+                        <tr>
+                          <td
+                            align="left"
+                            style="
+                              font-family:
+                                &quot;Manrope&quot;, Helvetica, Arial,
+                                sans-serif;
+                              font-size: 13px;
+                              font-weight: 500;
+                              color: #0c1119;
+                              line-height: 130%;
+                              letter-spacing: -0.1px;
+                            "
+                          >
+                            Предлагаю короткий созвон на 15 минут, покажу
+                            примеры реализации. Когда вам будет удобно?
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td height="40" style="font-size: 0; line-height: 0">
+                      &nbsp;
+                    </td>
+                  </tr>
+                  <!-- Блок кнопок -->
+                  <tr>
+                    <td align="center">
+                      <table
+                        align="center"
+                        cellpadding="0"
+                        cellspacing="0"
+                        role="presentation"
+                        class="m-w-100"
+                        style="margin: 0 auto"
+                      >
+                        <tr>
+                          <!-- Кнопка 1 (Динамическая ссылка на почту) -->
+                          <td align="center" class="m-btn-td">
+                            <table
+                              cellpadding="0"
+                              cellspacing="0"
+                              role="presentation"
+                              width="100%"
+                              align="center"
+                            >
+                              <tr>
+                                <td
+                                  align="center"
+                                  bgcolor="#1966ff"
+                                  style="border-radius: 100px"
+                                >
+                                  <a
+                                    class="m-btn"
+                                    href="mailto:hi@rybalkon.ru?subject=Назначить%20созвон%20-%20{{COMPANY_NAME}}"
+                                    target="_blank"
+                                    style="
+                                      display: inline-block;
+                                      padding: 15px 25px;
+                                      font-family:
+                                        &quot;Manrope&quot;, Helvetica, Arial,
+                                        sans-serif;
+                                      font-size: 15px;
+                                      font-weight: 600;
+                                      color: #ffffff;
+                                      text-decoration: none;
+                                      line-height: 110%;
+                                      letter-spacing: -0.15px;
+                                      box-sizing: border-box;
+                                      text-align: center;
+                                    "
+                                  >
+                                    Назначить созвон
+                                  </a>
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                          <td
+                            width="8"
+                            class="m-btn-gap"
+                            style="font-size: 0; line-height: 0"
+                          >
+                            &nbsp;
+                          </td>
+                          <!-- Кнопка 2 -->
+                          <td align="center" class="m-btn-td">
+                            <table
+                              cellpadding="0"
+                              cellspacing="0"
+                              role="presentation"
+                              width="100%"
+                              align="center"
+                            >
+                              <tr>
+                                <td
+                                  align="center"
+                                  bgcolor="#EDEEF0"
+                                  style="border-radius: 100px"
+                                >
+                                  <a
+                                    class="m-btn"
+                                    href="https://rybalkon.ru"
+                                    target="_blank"
+                                    style="
+                                      display: inline-block;
+                                      padding: 15px 25px;
+                                      font-family:
+                                        &quot;Manrope&quot;, Helvetica, Arial,
+                                        sans-serif;
+                                      font-size: 15px;
+                                      font-weight: 600;
+                                      color: #0d111a;
+                                      text-decoration: none;
+                                      line-height: 110%;
+                                      letter-spacing: -0.15px;
+                                      box-sizing: border-box;
+                                      text-align: center;
+                                    "
+                                  >
+                                    Посмотреть портфолио
+                                  </a>
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td height="80" style="font-size: 0; line-height: 0">&nbsp;</td>
+            </tr>
+
+            <!-- Футер (Динамическая отписка) -->
+            <tr>
+              <td align="center">
+                <table
+                  width="100%"
+                  cellpadding="0"
+                  cellspacing="0"
+                  role="presentation"
+                >
+                  <tr>
+                    <td style="padding: 30px 0; border-top: 1px solid #e0e0e0">
+                      <table
+                        width="100%"
+                        class="m-footer-wrap"
+                        cellpadding="0"
+                        cellspacing="0"
+                        role="presentation"
+                      >
+                        <tr>
+                          <td
+                            width="50%"
+                            align="left"
+                            valign="top"
+                            class="m-footer-col"
+                            style="
+                              font-family:
+                                &quot;Manrope&quot;, Helvetica, Arial,
+                                sans-serif;
+                              font-size: 10px;
+                              font-weight: 500;
+                              line-height: 110%;
+                              letter-spacing: -0.1px;
+                            "
+                          >
+                            <a
+                              href="{{UNSUBSCRIBE_LINK}}"
+                              style="color: #808080; text-decoration: underline"
+                              >Отказаться от рассылки</a
+                            >
+                          </td>
+                          <td
+                            width="50%"
+                            align="right"
+                            valign="top"
+                            class="m-footer-col"
+                            style="
+                              font-family:
+                                &quot;Manrope&quot;, Helvetica, Arial,
+                                sans-serif;
+                              font-size: 10px;
+                              font-weight: 500;
+                              color: #808080;
+                              line-height: 110%;
+                              letter-spacing: -0.1px;
+                            "
+                          >
+                            Самозанятый Никита Рыбалко
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <!--[if (gte mso 9)|(IE)]>
+        </td></tr></table>
+        <![endif]-->
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
